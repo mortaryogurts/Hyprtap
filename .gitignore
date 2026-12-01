@@ -1,0 +1,18 @@
+# Build outputs
+/fourfinger-tap.so
+/tests/test_tap_detector
+*.o
+
+# Local Hyprland source checkout and scratch files (not part of the plugin)
+/Hyprland/
+/hyprplugin/
+
+# Nix / direnv
+/result
+/.direnv/
+
+# Editors and OS metadata
+.vscode/
+.idea/
+*.swp
+.DS_Store

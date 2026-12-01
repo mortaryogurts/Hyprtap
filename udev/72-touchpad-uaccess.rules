@@ -1,0 +1,4 @@
+# Grant the active seat user read access to touchpads so user-space tools
+# (like the fourfinger-tap Hyprland plugin) can read raw multitouch events.
+# Only touchpads are affected; keyboards and other input devices are not.
+SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_TOUCHPAD}=="1", TAG+="uaccess"
